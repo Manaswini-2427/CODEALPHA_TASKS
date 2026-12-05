@@ -1,0 +1,4 @@
+STOCK PORTFOLIO
+AAPL - Quantity: 540 - Value: $97200
+
+Total Investment: $97200
